@@ -4,6 +4,7 @@ minimumReleaseAgeExclude:
   - '@vercel/speed-insights@2.1.1'
   - lucide-react@1.81.0
   - react-resizable-panels@4.24.3
+  - vue-router@5.5.2
 
 overrides:
   nanoid: ^3.3.20
