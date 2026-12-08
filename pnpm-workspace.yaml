@@ -1,0 +1,15 @@
+packages:
+  - .
+
+minimumReleaseAgeExclude:
+  - svelte@5.59.2
+  - '@vercel/speed-insights@2.1.1'
+  - lucide-react@1.81.0
+  - react-resizable-panels@4.24.3
+  - '@types/node@26.6.11'
+
+overrides:
+  nanoid: ^3.3.20
+  postcss: ^8.5.33
+  source-map-js: ^1.2.4
+  turbo-stream: ^3.2.1
